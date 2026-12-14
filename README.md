@@ -4,15 +4,17 @@
 
 | Cask | App | Requires |
 | --- | --- | --- |
+| [`hoppery`](Casks/hoppery.rb) | [Hoppery](https://hoppery.benjaminhuebner.com) is an app store for Homebrew: it installs, updates and removes Mac apps. | macOS 26, Apple silicon |
 | [`smuggler`](Casks/smuggler.rb) | [Smuggler](https://smuggler.benjaminhuebner.com) frees downloaded files from macOS quarantine. | macOS 26 |
 
 ## Install
 
 ```sh
+brew install --cask benjaminhuebner/tap/hoppery
 brew install --cask benjaminhuebner/tap/smuggler
 ```
 
-That one command adds the tap and installs the app. Homebrew only loads casks from a third-party tap once you trust them, and installing by the full name trusts exactly this cask and nothing else in the tap.
+Each command adds the tap and installs its app. Homebrew only loads casks from a third-party tap once you trust them, and installing by the full name trusts exactly this cask and nothing else in the tap.
 
 To use the short name instead, add the tap and trust the cask yourself:
 
@@ -39,6 +41,8 @@ brew uninstall --cask smuggler
 ```
 
 Add `--zap` to remove the app's settings and data as well.
+
+Hoppery is the exception: choose Uninstall Hoppery… in its app menu, which also removes its helper and the password the helper keeps.
 
 ## Problems
 
