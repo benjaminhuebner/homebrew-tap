@@ -2,7 +2,7 @@ cask "hoppery" do
   version "1.0"
   sha256 "9b138cb3e69c245cc056c25f931707aa5a1cf1e1fc8fd80d199892176d2fc06e"
 
-  url "https://github.com/benjaminhuebner/Hoppery/releases/download/v#{version}/Hoppery.dmg"
+  url "https://hoppery.benjaminhuebner.com/download/v#{version}/Hoppery.dmg"
   name "Hoppery"
   desc "App store for browsing, installing and updating Homebrew casks"
   homepage "https://hoppery.benjaminhuebner.com/"
