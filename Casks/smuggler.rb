@@ -2,7 +2,7 @@ cask "smuggler" do
   version "1.1"
   sha256 "0de01a5b6d47f1888da5673f7b03fe57f90f72feaa7831a122c5f39569d3b053"
 
-  url "https://github.com/benjaminhuebner/Smuggler/releases/download/v#{version}/Smuggler.dmg"
+  url "https://smuggler.benjaminhuebner.com/download/v#{version}/Smuggler.dmg"
   name "Smuggler"
   desc "Utility to remove the quarantine attribute from downloaded files"
   homepage "https://smuggler.benjaminhuebner.com/"
